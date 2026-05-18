@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-base: #081420;
+  --color-bg-deep: #06111c;
+  --color-bg-surface: #0d1f2f;
+  --color-bg-elevated: #132b3f;
+  --color-text-primary: #f0ede6;
+  --color-text-secondary: #b8c2cc;
+  --color-text-dim: #778899;
+  --color-border-default: #1e3448;
+  --color-accent-coral: #ff6b4a;
+  --color-accent-sky: #38bdf8;
+  --color-accent-amber: #fbbf24;
+}
+
+html,
+body,
+#__nuxt {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg-deep);
+  color: var(--color-text-primary);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.animate-delay-1 {
+  animation-delay: 0.08s;
+}
+
+.animate-delay-2 {
+  animation-delay: 0.16s;
+}
+
+.animate-delay-3 {
+  animation-delay: 0.24s;
+}
+
+.animate-delay-4 {
+  animation-delay: 0.32s;
+}
